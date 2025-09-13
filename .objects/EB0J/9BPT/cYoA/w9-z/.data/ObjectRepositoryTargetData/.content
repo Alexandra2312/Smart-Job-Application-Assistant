@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="6pxNBY-5TEKV6yp_SEnJ5A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="" CVScreenId="622daa9c-2ef6-428a-aa42-6859f7241c34" CvElementArea="99, 994, 214, 57" CvTextArea="122, 1011, 166, 24" CvTextArgument="Submit Application" CvType="Button" DesignTimeRectangle="99, 994, 214, 57" ElementType="Button" Guid="0d6ce12f-6abd-465a-8338-9bff12ba1c3e" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='Mock Job Application - Google Chrome' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="1f6caf92545db3b0cfcbdc5a1256b7ba.png" xmlns="">0cOqqMnnOCUWtg-Sy2w6qRg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

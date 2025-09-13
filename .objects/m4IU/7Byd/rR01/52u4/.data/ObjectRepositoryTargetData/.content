@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="5ta0LD-ujkCAvNE5-mtrww" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="https://www.linkedin.com/jobs/collections/recommended/?currentJobId=4278934082&amp;discover=recommended&amp;discoveryOrigin=JOBS_HOME_JYMBII" DesignTimeRectangle="114, 607, 732, 4727" DesignTimeScaleFactor="1.5" ElementType="List" FullSelectorArgument="&lt;webctrl parentid='main' tag='UL' /&gt;" Guid="5d58b5af-80b2-422a-926d-fdd23a9c200c" ScopeSelectorArgument="&lt;html app='chrome.exe' title='(20) Top job picks for you | LinkedIn' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="4bd054f80e171760dcbd92c84118ebe1.png" xmlns="">0KcS8rdU_qUiQBR8AM6v4jA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">ExtractData</x:String>
+    <TargetAnchorable x:Key="NextLinkTarget" BrowserURL="linkedin.com/jobs/collections/recommended" CVScreenId="8fca80ee-1057-424e-a48a-22e8c55c7ff7" CvElementArea="789, 906, 25, 34" CvTextArea="735, 914, 48, 19" CvTextArgument="Next" CvType="ArrowButton" DesignTimeRectangle="725, 898, 97, 48" DesignTimeScaleFactor="1.5" ElementType="Button" FullSelectorArgument="&lt;webctrl id='ember1041' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ember1041' tag='BUTTON' type='button' class='artdeco-button artdeco-button--muted artdeco-button--icon-right artdeco-button--1 artdeco-button--tertiary ember-view jobs-search-pagination__button jobs-search-pagination__button--next' aaname='                           Next ' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Next' /&gt;" Guid="869df55e-0dea-491d-873a-7dcc20ffdf14" ScopeSelectorArgument="&lt;html app='chrome.exe' title='(20) Top job picks for you | LinkedIn' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="8fca80ee-1057-424e-a48a-22e8c55c7ff7" CvTextArea="735, 914, 48, 19" CvTextArgument="Next" CvType="Text" DesignTimeRectangle="737, 907, 46, 30" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='ember1041' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='ember1041' tag='SPAN' type='' class='artdeco-button__text' aaname='     Next ' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Next' /&gt;" Guid="cdc92451-c99e-4a93-b638-56bf26d56340" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

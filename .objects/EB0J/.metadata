@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Mock Job Application",
+  "Type": "App",
+  "Id": "EB0JTUqn6kGhvUeLwgr9iA",
+  "Reference": "EcZeRXKWB0SL4hjfVO-r3w/EB0JTUqn6kGhvUeLwgr9iA",
+  "Created": "2025-08-26T06:11:23.0398389Z",
+  "Updated": "2025-08-26T06:11:23.0398389Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

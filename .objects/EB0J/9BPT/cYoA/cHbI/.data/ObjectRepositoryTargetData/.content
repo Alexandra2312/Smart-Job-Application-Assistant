@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Gd2rXbEskEuQJ750jLv5Og" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="" CVScreenId="622daa9c-2ef6-428a-aa42-6859f7241c34" CvTextArea="99, 693, 183, 27" CvTextArgument="Upload Resume" CvType="Text" DesignTimeRectangle="99, 693, 183, 27" ElementType="Text" Guid="7f55e44d-9745-42ff-95f6-a4897589cc61" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='Mock Job Application - Google Chrome' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="622daa9c-2ef6-428a-aa42-6859f7241c34" CvElementArea="111, 737, 136, 36" CvTextArea="123, 744, 109, 19" CvTextArgument="Choose File" CvType="Button" DesignTimeRectangle="111, 737, 136, 36" ElementType="Button" Guid="5def3967-316b-45af-9b18-c732118e57f1" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="3aad3ef18f408d00aa7501b1add1c596.png" xmlns="">02I8gnCdtTUiQBsOGoHZUQQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="tZyGiLwS4E-dMGQnTGdS-g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="" CVScreenId="a93629dc-b96a-4691-a7fe-5daee159bd9b" CvTextArea="99, 686, 174, 22" CvTextArgument="Phone Number" CvType="Text" DesignTimeRectangle="99, 686, 174, 22" ElementType="Text" Guid="94e6aaa7-c743-4cc1-aadb-2a2cdda03791" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='Mock Job Application - Google Chrome' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="a93629dc-b96a-4691-a7fe-5daee159bd9b" CvElementArea="97, 718, 632, 51" CvType="InputBox" DesignTimeRectangle="97, 718, 632, 51" ElementType="InputBox" Guid="5b88040b-67c2-4a1c-88fe-8c80a5a4faa0" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6febf00fff03db0569328c5d23a56339.png" xmlns="">0C95fUgOBsEGfMcOoF5pt3w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Mock Job Application",
+  "Type": "Screen",
+  "Id": "cYoACxV9pEqL2ohELHst4g",
+  "Reference": "EcZeRXKWB0SL4hjfVO-r3w/cYoACxV9pEqL2ohELHst4g",
+  "ParentRef": "EcZeRXKWB0SL4hjfVO-r3w/9BPTN8-1QkeT9oXBJED-Ow",
+  "Created": "2025-08-26T06:11:23.1016863Z",
+  "Updated": "2025-08-26T06:11:23.1016863Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

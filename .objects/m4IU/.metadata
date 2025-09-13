@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome (20) Top job picks for you  LinkedIn",
+  "Type": "App",
+  "Id": "m4IUgkh1XUSyMqjI_YRtAw",
+  "Reference": "EcZeRXKWB0SL4hjfVO-r3w/m4IUgkh1XUSyMqjI_YRtAw",
+  "Created": "2025-08-26T05:30:44.7948137Z",
+  "Updated": "2025-08-26T05:30:44.7948137Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
